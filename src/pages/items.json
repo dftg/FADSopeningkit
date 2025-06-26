@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "name": "Chart A",
+    "category": "charts",
+    "image": "https://drive.google.com/uc?export=view&id=1uWlC5gGfNpQLZmX8wToK0VApklKk8AqF",
+    "price": 10.0
+  },
+  {
+    "id": "2",
+    "name": "Plaque B",
+    "category": "plaques",
+    "image": "https://drive.google.com/uc?export=view&id=1Glx_J7RmA6UdAFUdiMDHplAG-KRn_78v",
+    "price": 15.5
+  },
+  {
+    "id": "3",
+    "name": "Custom Print Item C",
+    "category": "custom",
+    "image": "https://drive.google.com/uc?export=view&id=1VWxfZcYqEIAuCWjLPIef4dMZfJNV-U_s",
+    "price": 8.25
+  }
+]
